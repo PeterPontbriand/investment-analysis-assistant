@@ -23,6 +23,7 @@ Everything below was moved from the Engine's repository without rewording. It is
 - [Light Mode and the version 0.2 criteria](inherited/LIGHT_MODE_AND_V0_2_CRITERIA.md).
 - [Version 1.0 steps 6 and 7](inherited/V1_0_STEPS_6_AND_7.md): multi-step autonomy and executive reporting.
 - [Reference copy of the Engine's retired model loop](../reference/ian-loop/README.md). It is not part of any build.
+- [Reference copy of the Engine's retired trajectory telemetry](../reference/ian-telemetry/README.md). It is not part of any build.
 
 ## Open questions
 
