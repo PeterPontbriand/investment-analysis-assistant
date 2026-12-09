@@ -8,4 +8,6 @@ Start with the [plan](docs/PLAN.md). How this application relates to the others 
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+The license applies to what this repository holds today: the plan and the reference copies of earlier code. The assistant may be sold. Its new code will not be published here until its license is chosen. The [suite direction record](https://github.com/PeterPontbriand/investment-analysis-suite/blob/main/docs/DIRECTION.md#licensing-and-the-openpaid-line-2026-12-09-project-owner) states the rule.

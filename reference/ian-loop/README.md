@@ -8,4 +8,4 @@ This is not part of any build and does not run. It is kept for study.
 - **Tests copied from other folders:** `tests/orchestrator/test_orchestrator.py`, `tests/orchestrator/test_reliability_enforcement.py` and `tests/evaluation/test_ollama_runner.py`. They exercise the loop and the Ollama runner and may reference Engine fixtures that are not copied.
 - **Not copied:** the tool handlers, dispatcher, tool registry and reliability modules that the Engine's strategies still use. They remain in the Engine.
 
-The history of the loop is in the [suite documentation](https://github.com/PeterPontbriand/investment-analysis-suite/blob/main/docs/history/MODEL_LOOP.md). The license of the copied files is Apache-2.0, as in the Engine.
+The history of the loop is in the [suite documentation](https://github.com/PeterPontbriand/investment-analysis-suite/blob/main/docs/history/MODEL_LOOP.md). The license of the copied files is Apache-2.0, as in the Engine. They were published under that license and stay under it. This does not set the license of the assistant's new code.
