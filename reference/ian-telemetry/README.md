@@ -25,4 +25,4 @@ what its own model loop does.
   retries and tool calls; after the loop left, only the Golden Suite runner and the command line's data-quality hook
   recorded events, and nothing read them back.
 
-The license of the copied files is Apache-2.0, as in the Engine.
+The license of the copied files is Apache-2.0, as in the Engine. They were published under that license and stay under it. This does not set the license of the assistant's new code.
