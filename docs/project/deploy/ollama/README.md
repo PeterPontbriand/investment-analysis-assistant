@@ -1,6 +1,6 @@
 # Ollama Deployment Artifacts
 
-This directory holds one historical Ollama Modelfile. The assistant has no configured application model yet. The Engine does not interact with language models. The Engine removed this Modelfile on 2026-12-06 and kept it at the tag [`model-loop-snapshot`](https://github.com/PeterPontbriand/investment-analysis-engine/tree/model-loop-snapshot).
+This directory holds one historical Ollama Modelfile. The assistant has no configured application model yet. The Engine does not interact with language models. The Engine kept this Modelfile at the tag [`model-loop-snapshot`](https://github.com/PeterPontbriand/investment-analysis-engine/tree/model-loop-snapshot) and no longer carries it.
 
 ## Historical Step 2.5 Cline implementation model
 
