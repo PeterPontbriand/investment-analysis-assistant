@@ -25,6 +25,10 @@ Everything below was moved from the Engine's repository without rewording. It is
 - [Reference copy of the Engine's retired model loop](../reference/ian-loop/README.md). It is not part of any build.
 - [Reference copy of the Engine's retired trajectory telemetry](../reference/ian-telemetry/README.md). It is not part of any build.
 
+## Historical deployment configuration
+
+The [Ollama deployment record](project/deploy/ollama/README.md) preserves a past model configuration. It is not an active recommendation.
+
 ## Open questions
 
 - How the assistant's tool layer calls the Engine: a client generated from the Engine's published API description, or an MCP adapter.
