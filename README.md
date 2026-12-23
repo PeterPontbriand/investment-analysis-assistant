@@ -4,6 +4,8 @@ Planning for a local assistant that answers plain-English questions from the evi
 
 The assistant is meant to run on the investor's own computer with a local language model. It reaches the Engine only through the Engine's versioned local HTTP API. A model's job here is narrow: it understands a question, writes sentences, and checks them. The Engine places every number.
 
+Development of the application continues in a private repository, `investment-analysis-assistant-app`, until the license is chosen. This repository stays public. It keeps the planning documents and the reference code that other documents link to, and its content does not change.
+
 Start with the [plan](docs/PLAN.md). How this application relates to the others is described in the [suite documentation](https://github.com/PeterPontbriand/investment-analysis-suite).
 
 ## License

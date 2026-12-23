@@ -2,6 +2,8 @@
 
 Status: early planning. Nothing here is scheduled, and nothing is built.
 
+Development of the application continues in a private repository, `investment-analysis-assistant-app`, until the license is chosen. This repository stays public. It keeps the planning documents and the reference code that other documents link to, and its content does not change. The working plan is in that repository's `docs/PLAN.md`.
+
 ## What this application is for
 
 A person asks a question about an instrument in ordinary words and gets an answer in ordinary words, built only from evidence the Investment Analysis Engine has stored. A local language model does narrow jobs: it understands the question, writes sentences, and checks them. It never calculates, never types a number, never advises, and never scores, ranks or predicts.
