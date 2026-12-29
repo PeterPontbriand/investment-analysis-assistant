@@ -1,6 +1,6 @@
 # Model rules inherited from the Engine's plans
 
-> Moved from the Investment Analysis Engine repository on 2026-12-06. Source: `docs/project/MASTER_PLAN.md` at commit [f2c38ae](https://github.com/PeterPontbriand/investment-analysis-engine/blob/f2c38aefd8483ebf1d660270da6504f7e8f36967/docs/project/MASTER_PLAN.md). These are the Master Plan's design principles 1, 2, 4, 15 and 17, its section 4 on hardware and model tiers, and the prompt-injection rule of its section 5, kept word for word. Relative links were rewritten to point at that commit, so they show the source as it was when this text was moved.
+> Moved from the Investment Analysis Engine repository on 2026-12-06. Source: `docs/project/MASTER_PLAN.md` at commit [f2c38ae](https://github.com/PeterPontbriand/investment-analysis-engine/blob/f2c38aefd8483ebf1d660270da6504f7e8f36967/docs/project/MASTER_PLAN.md). These are the Master Plan's design principles 1, 2, 4, 15 and 17, its section 4 on hardware and model tiers, and the prompt-injection rule of its section 5, kept word for word. Relative links were rewritten to point at that commit, so they show the source as it was when this text was moved. On 2026-12-29 the hardware examples were removed, because the suite's documents describe required capabilities and name no hardware brand or model.
 
 ## Design principles
 
@@ -22,7 +22,7 @@ Numbers are those in the Engine's Master Plan.
 
 - Light Mode is the **recommended default**. Plain-English answers (v0.3) must run within its footprint; a second, smaller model is allowed only if both fit together.
 - Full Dual-Tier Mode remains fully supported for users with workstation-class hardware.
-- See `docs/user/HARDWARE.md` for consumer hardware guidance (Apple Silicon, high-memory mini-PCs, discrete GPUs).
+- See `docs/user/HARDWARE.md` for consumer hardware guidance.
 
 Deep-tier model selection (when used) remains a configuration choice rather than a hard commitment.
 
